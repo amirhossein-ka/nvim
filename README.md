@@ -1,15 +1,11 @@
 # My neovim configs
 
-## Requirments
-[`packer`](https://github.com/wbthomason/packer.nvim#quickstart)
+## Requirements
 
-## installation
+- Neovim
+- [`lazy.nvim`](https://github.com/folke/lazy.nvim) (bootstraps automatically on first launch)
+- [`lazygit`](https://github.com/jesseduffield/lazygit) *(optional, for `<leader>gg`)*
 
-Just clone the repo at `$HOME/.config/nvim/`, run neovim and use `:PackerSync`
+## Installation
 
-
-### pictures
-
-![picture](pics/pic1.png)
-![picture](pics/pic2.png)
-![picture](pics/pic3.jpg)
+Just clone the repo at `$HOME/.config/nvim/` and run `nvim` — `lazy.nvim` will automatically install all plugins (or run `:Lazy sync`).
